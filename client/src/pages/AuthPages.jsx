@@ -127,7 +127,7 @@ export function LoginPage() {
                 ) : (
                   <User className="w-3.5 h-3.5 text-red-800 dark:text-amber-400" />
                 )}
-                <span>Student (Ajay)</span>
+                <span>Student (Akhilesh)</span>
               </button>
 
               <button
@@ -457,7 +457,7 @@ export function RegisterPage() {
                       name="name"
                       value={formData.name}
                       onChange={handleChange}
-                      placeholder="e.g. Ajay Chaudhary"
+                      placeholder="e.g. Akhilesh Gautam"
                       className="w-full pl-9 pr-3 py-2.5 bg-white border border-gray-300 rounded-lg text-xs font-body font-medium text-gray-900 focus:outline-none focus:border-gray-900 focus:ring-2 focus:ring-gray-300 transition-all"
                       required
                     />

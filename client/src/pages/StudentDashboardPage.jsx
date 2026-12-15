@@ -183,7 +183,7 @@ export default function StudentDashboardPage() {
               Autonomous Student Portal
             </div>
             <h1 className="text-2xl sm:text-4xl font-headline font-extrabold text-white leading-tight tracking-tight drop-shadow-md">
-              Welcome back, {student?.name || 'Ajay Chaudhary'}! 👋
+              Welcome back, {student?.name || 'Akhilesh Gautam'}! 👋
             </h1>
             <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-slate-100 font-label font-bold drop-shadow-xs">
               <span>{student?.course}</span>

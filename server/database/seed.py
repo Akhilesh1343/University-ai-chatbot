@@ -54,7 +54,7 @@ def seed_database():
         cursor.execute("SELECT id, name FROM users WHERE role = 'student' LIMIT 1")
         st_row = cursor.fetchone()
         author_id = st_row["id"] if st_row else 1
-        author_name = st_row["name"] if st_row else "Ajay Chaudhary"
+        author_name = st_row["name"] if st_row else "Akhilesh Gautam"
 
         posts = [
             ("Morning Mindfulness", "What is one small thing you can notice today that usually goes unseen?", "Daily Prompt", 124, 42),
@@ -87,7 +87,7 @@ def seed_database():
     cursor.execute('''
     INSERT INTO users (student_id, name, email, password_hash, role, course, branch, semester, section, phone, attendance_pct, fee_status, email_verified)
     VALUES (?, ?, ?, ?, 'student', ?, ?, ?, ?, ?, ?, ?, 1)
-    ''', ("STU1001", "Ajay Chaudhary", "student101@abcuniversity.edu", student_pass, "B.Tech Computer Science", "CSE", "Semester 5", "Section A", "+91-9876543210", 87.6, "Paid"))
+    ''', ("STU1001", "Akhilesh Gautam", "student101@abcuniversity.edu", student_pass, "B.Tech Computer Science", "CSE", "Semester 5", "Section A", "+91-9876543210", 87.6, "Paid"))
     user1_id = cursor.lastrowid
     create_initial_student_attendance(cursor, user1_id, "B.Tech Computer Science")
 
@@ -395,9 +395,9 @@ def seed_database():
     cursor.execute("SELECT COUNT(*) FROM support_tickets")
     if cursor.fetchone()[0] == 0:
         tickets = [
-            ("TICK-1024", user1_id, "Ajay Chaudhary", "STU1001", "Fee payment deducted from bank account but portal status shows pending.", "Finance & Fees", "High", "Open"),
-            ("TICK-1019", user1_id, "Ajay Chaudhary", "STU1001", "Attendance discrepancy in Database Systems lab on Sep 22nd.", "Academics", "Medium", "In Progress"),
-            ("TICK-1005", user1_id, "Ajay Chaudhary", "STU1001", "Library digital portal login credentials reset requested.", "Library", "Low", "Resolved")
+            ("TICK-1024", user1_id, "Akhilesh Gautam", "STU1001", "Fee payment deducted from bank account but portal status shows pending.", "Finance & Fees", "High", "Open"),
+            ("TICK-1019", user1_id, "Akhilesh Gautam", "STU1001", "Attendance discrepancy in Database Systems lab on Sep 22nd.", "Academics", "Medium", "In Progress"),
+            ("TICK-1005", user1_id, "Akhilesh Gautam", "STU1001", "Library digital portal login credentials reset requested.", "Library", "Low", "Resolved")
         ]
         for tcode, uid, sname, sid, issue, cat, prio, st in tickets:
             cursor.execute('''

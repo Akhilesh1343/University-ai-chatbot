@@ -48,7 +48,7 @@ class BackendTestCase(unittest.TestCase):
         self.assertIn("overall_percentage", data)
         self.assertIn("subjects", data)
         self.assertGreater(len(data["subjects"]), 0)
-        self.assertEqual(data["student_name"], "Ajay Chaudhary")
+        self.assertEqual(data["student_name"], "Akhilesh Gautam")
 
     def test_ai_assistant_attendance_queries(self):
         # Query 1: What is my attendance?
@@ -57,7 +57,7 @@ class BackendTestCase(unittest.TestCase):
         })
         self.assertEqual(res1.status_code, 200)
         d1 = json.loads(res1.data)
-        self.assertIn("Ajay Chaudhary", d1["reply"])
+        self.assertIn("Akhilesh Gautam", d1["reply"])
         self.assertIn("87.6%", d1["reply"])
 
         # Query 2: Lowest attendance subject
